@@ -1,4 +1,4 @@
-# Delimiter 구분자로 임시 테이블 생성 반환하는 function
+### Delimiter 구분자로 임시 테이블 생성 반환하는 function
 
 CREATE FUNCTION [dbo].[uFn_Split]  
  (@ListStr VARCHAR(8000)         
