@@ -1,3 +1,4 @@
+ORA-00600[4193] 장애 해결 방안 ->https://adbancedteam.tistory.com/147
 
 Startup
 Database mounted.
