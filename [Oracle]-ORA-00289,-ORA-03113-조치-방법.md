@@ -1,3 +1,22 @@
+
+Startup
+Database mounted.
+1.ORA-01589: must use RESETLOGS or NORESETLOGS option for database open
+-> Alter database open resetlogs;
+2.ORA-01248:
+-> alter database recover datafile 24;
+
+-- Recovery시도 했으나 실패
+SQL> RECOVER DATABASE;
+ORA-00283: recovery session canceled due to errors
+ORA-00264: no recovery required
+
+-- 기존의 Controlfile을 가지고 복구 수행
+SQL> RECOVER DATABASE USING BACKUP CONTROLFILE;
+ORA-00279: change 922690 generated at 04/29/2008 15:25:51 needed for thread 1
+ORA-00289: suggestion : D:\ARCHIVE\ARC00027.001
+ORA-00280: change 922690 for thread 1 is in sequence #27
+
 ****ORA-00289:
 SQL> alter database recover datafile 24;
 alter database recover datafile 24
