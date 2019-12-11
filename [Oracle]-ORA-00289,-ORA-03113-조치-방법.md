@@ -1,3 +1,25 @@
+****ORA-00289:
+SQL> alter database recover datafile 24;
+alter database recover datafile 24
+*
+ERROR at line 1:
+ORA-00279: change 818332336 generated at 04/05/2007 05:15:16 needed for thread
+1
+ORA-00289: suggestion : J:\ARCHIVE_DEST2\ARCRECON_S358351594984777.ARC
+ORA-00280: change 818332336 for thread 1 is in sequence #35835
+ 
+After it proposes you an archived log either:
+1/ accept it with: alter database recover continue;
+2/ change the name with: alter database recover logfile '<name>';
+3/ stop with: alter database recover cancel;
+ 
+You can also say it continues automatically without asking you for each log file, answer:
+ 
+4/ alter database recover continue default;
+Or start with:
+5/ alter database recover automatic datafile 24;
+
+
 http://blog.naver.com/PostView.nhn?blogId=blacksmail&logNo=150097888142
 
 1. 에러 상황
