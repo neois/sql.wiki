@@ -1,3 +1,4 @@
+http://blog.naver.com/PostView.nhn?blogId=blacksmail&logNo=150097888142
 
 1. 에러 상황
   * Oracle 상당한 부하 중에강제 종료
