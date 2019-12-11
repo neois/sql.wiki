@@ -100,3 +100,7 @@ ADAMS
 JAMES
 FORD
 MILLER
+
+시작->실행->서비스
+그다음에 커맨드창 들어가셔서 리스너 구동 확인 (lsnrctl status)
+sqlplus 들어가서 DB 구동 확인 ( sqlplus "/ as sysdba" 후 select staus from v$instance;)
