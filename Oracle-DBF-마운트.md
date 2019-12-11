@@ -1,3 +1,5 @@
+https://gunnm.tistory.com/77
+
 ora-00600 kcratr_scan_lastbwr
 
 기존에 사용하던 oracle 디렉토리를 다른 디렉토리로 옮김
